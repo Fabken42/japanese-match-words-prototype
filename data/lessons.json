@@ -1,0 +1,258 @@
+{
+  "lessons": [
+    {
+      "id": "1",
+      "title": "Situações familiares e relacionamentos",
+      "source": "Texto adaptado",
+      "sentences": [
+        {
+          "id": "sentence_1",
+          "mixedText": "離婚(りこん)[divórcio] して 新しい 彼氏(かれし)[namorado] が できて 舞い上がっている（まいあがっている）[estar_animado/encantado]",
+          "portugueseTranslation": "Estou animada/encantada porque me divorciei e arranjei um novo namorado"
+        },
+        {
+          "id": "sentence_2",
+          "mixedText": "でも カレシは 子供(こども)に 当たり(あたり)[tratamento] が 強い(つよい)[duro/agressivo]",
+          "portugueseTranslation": "Mas o namorado trata as crianças de forma dura/agressiva"
+        },
+        {
+          "id": "sentence_3",
+          "mixedText": "子供(こども)は カレシを 嫌(いや)がっている[estar_mostrando_aversão]",
+          "portugueseTranslation": "As crianças estão mostrando aversão ao namorado"
+        },
+        {
+          "id": "sentence_4",
+          "mixedText": "そんな 状況(じょうきょう)[circunstância] の シングルマザーの 方(かた)に 少しでも 交際(こうさい)[relacionamento] や 再婚(さいこん)[novo_casamento] を 考(かんが)え直(なお)す[reconsiderar] きっかけ[oportunidade/impulso] に なればと 思(おも)う[penso]",
+          "portugueseTranslation": "Penso que isso possa servir como um pequeno impulso para que mães solteiras nessa situação reconsiderem o relacionamento ou o novo casamento"
+        },
+        {
+          "id": "sentence_5",
+          "mixedText": "今回(こんかい) 幼(おさな)い 子供(こども)が 亡(な)くなって[faleceu] しまう 最悪(さいあく)[pior] の 状況(じょうきょう)[cenário] に なってしまった[acabou_se_tornando]",
+          "portugueseTranslation": "Desta vez, acabou se tornando o pior cenário possível, com uma criança pequena tendo falecido"
+        },
+        {
+          "id": "sentence_6",
+          "mixedText": "ゆきくんが あれだけ 周囲(しゅうい)[ao_redor] にも 嫌(いや)がり[aversão/desagrado] を 見(み)せていた[mostrava] のになんで 一緒(いっしょ)に 居続(いつづ)けた[continuou_junto] んだろう",
+          "portugueseTranslation": "O Yukikun mostrava tanta aversão a ele para todos ao redor, por que será que ela continuou com ele?"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Gravidez e viagens",
+      "source": "Texto adaptado",
+      "sentences": [
+        {
+          "id": "sentence_1",
+          "mixedText": "そもそも お腹(なか)が 大(おお)きい 状況(じょうきょう)[situação] で 旅行(りょこう)に 行(い)くなら、移動(いどう)中(ちゅう)[durante_o_trajeto] に 必(かなら)ず 座(すわ)れる 用意(ようい)[preparação] を してでないと いけないと 思(おも)う[penso]",
+          "portugueseTranslation": "Penso que, antes de mais nada, se for viajar estando com a barriga grande, é preciso se preparar para conseguir sentar durante o trajeto"
+        },
+        {
+          "id": "sentence_2",
+          "mixedText": "車移動(くるまいどう)[deslocamento_de_carro] であったり 公共交通機関(こうきょうこうつうきかん)[transporte_público] なら 早期(そうき)[com_antecedência] に 指定(してい)[reserva_marcada] を 取(と)ったり",
+          "portugueseTranslation": "Se for de carro ou transporte público, deve-se reservar lugar com antecedência"
+        },
+        {
+          "id": "sentence_3",
+          "mixedText": "急(きゅう)な 体調不良(たいちょうふりょう)[mal-estar_súbito] は 妊婦(にんぷ)さん 本人(ほんにん)[própria] だけでなく、お腹(なか)の お子(こ)さんにも 重大(じゅうだい)[grave] な 影響(えいきょう)[impacto] を 及(およ)ぼすかもしれない[pode_causar]",
+          "portugueseTranslation": "Um mal-estar súbito pode causar um impacto grave não apenas na própria gestante, mas também no bebê"
+        },
+        {
+          "id": "sentence_4",
+          "mixedText": "席(せき)を 嫌々(いやいや)[relutantemente] 譲(ゆず)った[cedeu] 人(ひと)は、立(た)っていた 妊婦(にんぷ)さんや その 旦那(だんな)さんの、 意識(いしき)[consciência/senso] の 低(ひく)さにも 立腹(りっぷく)[indignou-se] したんだと 思(おも)う[acho]",
+          "portugueseTranslation": "Acho que a pessoa que cedeu o lugar relutantemente ficou indignada também com a falta de consciência da gestante e do marido dela"
+        },
+        {
+          "id": "sentence_5",
+          "mixedText": "遊(あそ)びに 行(い)きたい 気持(きも)ち[sentimento/vontade] も わかる[compreendo] けど、指定(してい)が 取(と)れない 状況(じょうきょう)[situação] なら 近場(ちかば)[lugar_próximo] で 身体(からだ)に 負担(ふたん)[sobrecarga] が 掛(か)からない 移動(いどう)[deslocamento] に すればいい[bastaria_fazer]",
+          "portugueseTranslation": "Eu até entendo a vontade de viajar para se divertir, mas se não conseguir reservar lugar, bastaria ir a um lugar próximo com deslocamento que não sobrecarregue o corpo"
+        },
+        {
+          "id": "sentence_6",
+          "mixedText": "安定(あんてい)しているから 大丈夫(だいじょうぶ)[está_tudo_bem] といった 軽(かる)い 考(かんが)え[pensamento_leviano] は 良(よ)くない[não_é_bom]",
+          "portugueseTranslation": "Não é bom ter um pensamento leviano de que está tudo bem porque está no período estável"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Crítica à mídia e desinformação",
+      "source": "Texto adaptado",
+      "sentences": [
+        {
+          "id": "sentence_1",
+          "mixedText": "サンデーモーニング、 デマ[boato_falso] 批判(ひはん)[crítica] するのはいいけど、その 前(まえ)に メディア 側(がわ)[lado] の 姿勢(しせい)[postura] も ちゃんと 振(ふ)り返(かえ)った[refletir_sobre] 方(ほう)がいいと 思(おも)う[acho]",
+          "portugueseTranslation": "No Sunday Morning, tudo bem criticar boatos falsos, mas acho que antes disso seria melhor refletir também sobre a postura da própria mídia"
+        },
+        {
+          "id": "sentence_2",
+          "mixedText": "事件(じけん)[incidente] が 起(お)きるたびに「ショッキング」「 波紋(はもん)[repercussão/impacto] 」と 煽(あお)って[incitar/sensacionalizar] 視聴率(しちょうりつ)[audiência] 取(と)りにいって、 情報(じょうほう)[informações] が 錯綜(さくそう)[confusas/embaralhadas] すると 今度(こんど)は「SNSのデマ[boato_falso] が 問題(もんだい)」",
+          "portugueseTranslation": "Sempre que um incidente acontece, incitam com 'chocante' e 'repercussão' para buscar audiência, e quando as informações ficam confusas, aí dizem que 'os boatos falsos nas redes sociais são o problema'"
+        },
+        {
+          "id": "sentence_3",
+          "mixedText": "いや、その 土壌(どじょう)[terreno/ambiente] を 作(つく)ってるの 誰(だれ)？って 話(はなし)になる[chega-se_à_questão]",
+          "portugueseTranslation": "Não, aí chegamos à questão: quem está criando esse terreno fértil para os boatos?"
+        },
+        {
+          "id": "sentence_4",
+          "mixedText": "しかも 記者(きしゃ)クラブ[kennel_de_imprensa] 経由(けいゆう)[através_de] の 発表(はっぴょう)[anúncio] けで 十分(じゅうぶん)かと 言(い)われれば 疑問(ぎもん)[dúvida] が あるのは 事実(じじつ)[fato] だけど、だからといって“メディアは 正(ただ)しくてSNSが 悪(わる)い”みたいな 構図(こうず)[estrutura/enquadramento] に 持(も)っていく[levar_a] のは ちょっと 違(ちが)う[está_errado/diferente]",
+          "portugueseTranslation": "Além disso, é fato que há dúvidas sobre se é suficiente apenas o anúncio através do kennel de imprensa, mas levar isso para um enquadramento do tipo 'a mídia está certa e as redes sociais estão erradas' está meio errado"
+        },
+        {
+          "id": "sentence_5",
+          "mixedText": "結局(けっきょく)[no_final_das_contas]、 信頼(しんらい)[confiança] が 落(お)ちてる[está_caindo] のはSNSだけじゃなくて 既存(きそん)[existente] メディアも 同(おな)じ[igual]。そこを 棚(たな)に 上(あ)げて[colocar_de_lado/ignorar_própria_responsabilidade]「デマ[boato_falso] が〜」と 語(かた)っても[ainda_que_fale]、 説得力(せっとくりょく)[poder_de_convencimento] は 正直(しょうじき)[sinceramente] 弱(よわ)い[fraco] と 思(おも)う[acho]",
+          "portugueseTranslation": "No final das contas, a confiança que está caindo não é só das redes sociais, mas da mídia existente também. Acho que, sinceramente, mesmo que falem sobre 'os boatos falsos' ignorando a própria responsabilidade, o poder de convencimento é fraco"
+        }
+      ]
+    },
+
+    {
+      "id": "4",
+      "title": "Segurança nacional e diplomacia",
+      "source": "Texto adaptado",
+      "sentences": [
+        {
+          "id": "sentence_1",
+          "mixedText": "特に(とくに) 安全保障(あんぜんほしょう)[segurança_nacional] や 外交(がいこう)[diplomacia] においては、 価値観(かちかん)[valores] も 思想(しそう)[pensamento/ideologia] も 異(こと)なる 諸外国(しょがいこく)[vários_países_estrangeiros] が 相手(あいて)[interlocutor] ですから、 機密(きみつ)[sigiloso] 事項(じこう)[assuntos] や 非公開(ひこうかい)[não_público] の 交渉(こうしょう)[negociações] があるのは 当(あ)たり前[natural/óbvio] かと…",
+          "portugueseTranslation": "Especialmente em segurança nacional e diplomacia, como os interlocutores são vários países estrangeiros com valores e ideologias diferentes, acho que é natural haver assuntos sigilosos e negociações não públicas..."
+        },
+        {
+          "id": "sentence_2",
+          "mixedText": "丸裸(まるはだか)[completamente_exposto/sem_vestes] での 単純(たんじゅん)[simplista] 行動(こうどう)[ação] では とてもとても 務(つと)まらない[é_insustentável/não_é_possível_desempenhar] と 思(おも)います[penso]",
+          "portugueseTranslation": "Penso que agir de forma simplista e completamente exposta não é sustentável de maneira alguma"
+        },
+        {
+          "id": "sentence_3",
+          "mixedText": "だからこそ 有権者(ゆうけんしゃ)[eleitores] は、 安全保障(あんぜんほしょう)[segurança_nacional] に 対(たい)する 日頃(ひごろ)[cotidiano/habitual] からの 政党(せいとう)[partido_político] やトップの 方向性(ほうこうせい)[diretriz/orientação] を 重視(じゅうし)[valorizar/levar_a_sério] するのだと 思(おも)います[acredito]",
+          "portugueseTranslation": "Por isso mesmo, acredito que os eleitores levam a sério a orientação habitual dos partidos e líderes em relação à segurança nacional"
+        },
+        {
+          "id": "sentence_4",
+          "mixedText": "そうやって 選挙(せんきょ)[eleição] で 大勝(たいしょう)[grande_vitória] して 負託(ふたく)[mandato_de_confiança] を 得(え)た[obteve] のが 高市(たかいち) 政権(せいけん)[governo] ですので、 今(いま)は 功罪(こうざい)[méritos_e_deméritos] 両面(りょうめん)[ambos_os_lados] を 落(お)ち着(つ)いて[com_calma/serena] 見(み)る 時期(じき)[momento/fase] だと 思(おも)います[acho]",
+          "portugueseTranslation": "Foi assim que o governo Takaichi obteve uma grande vitória na eleição e recebeu o mandato de confiança, então acho que agora é momento de observar com calma ambos os lados, méritos e deméritos"
+        },
+        {
+          "id": "sentence_5",
+          "mixedText": "ＮＯなら 次(つぎ)の 選挙(せんきょ)[eleição] で 示(しめ)せばいい[é_só_mostrar/basta_indicar] のです",
+          "portugueseTranslation": "Se for 'não', basta indicar isso na próxima eleição"
+        }
+      ]
+    },
+
+    {
+      "id": "5",
+      "title": "Residência de estrangeiros no Japão",
+      "source": "Texto adaptado",
+      "sentences": [
+        {
+          "id": "sentence_1",
+          "mixedText": "日本(にほん)に 外国人(がいこくじん)[estrangeiro] が 居住(きょじゅう)[residir] する 場合(ばあい)[caso] の、その 居住(きょじゅう)[residência] に 関(かん)してですが、やはり 外国人(がいこくじん)[estrangeiro] に 対(たい)しては 不動産(ふどうさん)[imóvel] の 購入(こうにゅう)[compra] に 対(たい)して 何(なに)かしらの 制約(せいやく)[restrição] を 設(もう)けるべき[deveria_estabelecer] ですよね",
+          "portugueseTranslation": "Sobre a residência de estrangeiros no Japão, acho que deveria estabelecer algum tipo de restrição à compra de imóveis por estrangeiros"
+        },
+        {
+          "id": "sentence_2",
+          "mixedText": "日本(にほん)の 秩序(ちつじょ)[ordem] が 守(まも)られていて 治安(ちあん)[segurança_pública] が 良(よ)いのはその 通(とお)り[de_fato/é_verdade] なのですが、 日本人(にほんじん)からすれば、 外国人(がいこくじん)[estrangeiro] が 増(ふ)える 事(こと)で、 秩序(ちつじょ)[ordem] が 乱(みだ)れたり[seja_perturbada] 治安(ちあん)[segurança_pública] が 悪(わる)くなったり[piore] する 事(こと)を 懸念(けねん)[preocupação/receio] している 部分(ぶぶん)[aspecto/ponto] はあるのかと 思(おも)います[eu_acho]",
+          "portugueseTranslation": "É verdade que a ordem e a segurança pública do Japão são mantidas, mas acho que os japoneses têm um certo receio de que, com o aumento de estrangeiros, a ordem seja perturbada ou a segurança pública piore"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "Percepção chinesa sobre o Japão",
+      "source": "Texto adaptado",
+      "sentences": [
+        {
+          "id": "sentence_1",
+          "mixedText": "歴史(れきし)[história] 的(てき)にみて、 多(おお)くの 国(くに)が 中国(ちゅうごく)を 侵略(しんりゃく)[invadiram] したのに、なぜ、 中国(ちゅうごく)人(じん)は 日本(にほん)（ 日本(にほん)人(じん)）を 一番(いちばん) 恨(うら)んでいる[guardam_rancor] のでしょうか？",
+          "portugueseTranslation": "Vendo historicamente, muitos países invadiram a China, mas por que os chineses guardam mais rancor do Japão (japoneses)?"
+        },
+        {
+          "id": "sentence_2",
+          "mixedText": "中国(ちゅうごく)人(じん)として、 日本語(にほんご)でこの 質問(しつもん)にお 答(こた)えいたします",
+          "portugueseTranslation": "Como chinês, responderei a esta pergunta em japonês"
+        },
+        {
+          "id": "sentence_3",
+          "mixedText": "日本語(にほんご)はあまり 上手(じょうず)ではありませんので、もし 分(わ)かりづらい[difícil_de_entender] 部分(ぶぶん)[parte] がありましたら、どうかご 容赦(ようしゃ)[compreensão/perdão] ください",
+          "portugueseTranslation": "Meu japonês não é muito bom, então, se houver partes difíceis de entender, por favor, compreenda"
+        },
+        {
+          "id": "sentence_4",
+          "mixedText": "まず、「 本当(ほんとう)に 恨(うら)んでいる[guardam_rancor] のか？」という 質問(しつもん)に ついてですが、",
+          "portugueseTranslation": "Primeiramente, sobre a pergunta 'será que realmente guardam rancor?'"
+        },
+        {
+          "id": "sentence_5",
+          "mixedText": "中国(ちゅうごく)人(じん)には、 確(たし)かに 日本(にほん)に 対(たい)して 複雑(ふくざつ)[complexo] な 感情(かんじょう)[sentimento] があります",
+          "portugueseTranslation": "Os chineses certamente têm sentimentos complexos em relação ao Japão"
+        },
+        {
+          "id": "sentence_6",
+          "mixedText": "「 恨(うら)み[rancor] 」の 感情(かんじょう)[sentimento] も、ある 程度(ていど)[grau] の 存在感(そんざいかん)[presença] を 持(も)っているのは 事実(じじつ)[fato] です",
+          "portugueseTranslation": "É fato que o sentimento de rancor também tem uma certa presença"
+        },
+        {
+          "id": "sentence_7",
+          "mixedText": "しかし、「 本当(ほんとう)に 恨(うら)んでいる[guardam_rancor] のか？」と 現実的(げんじつてき)[realisticamente] に 聞(き)かれた 場合(ばあい)[caso] 、 答(こた)えは「 必(かなら)ずしもそうではない[nem_sempre_é_assim] 」となることが 多(おお)いです",
+          "portugueseTranslation": "Porém, se me perguntarem realisticamente 'será que realmente guardam rancor?', a resposta frequentemente é 'nem sempre é assim'"
+        },
+        {
+          "id": "sentence_8",
+          "mixedText": "簡(かん)単(たん)に 言(い)えば、 例(たと)えば――",
+          "portugueseTranslation": "Simplificando, por exemplo –"
+        },
+        {
+          "id": "sentence_9",
+          "mixedText": "「 隣(となり)の クラスの 人(ひと)は 全員(ぜんいん)[todos] 性格(せいかく)[personalidade] が 悪(わる)いらしいよ」という 話(はなし)を、 自分(じぶん)の クラスの 中(なか)だけで 聞(き)かされ 続(つづ)けたとします",
+          "portugueseTranslation": "Imagine que você continue ouvindo apenas dentro da sua própria classe que 'dizem que todos da classe ao lado têm personalidade ruim'"
+        },
+        {
+          "id": "sentence_10",
+          "mixedText": "実(じつ)際(さい)にその クラスの 人(ひと)と 会(あ)った 事(こと)がなくても、「 性格(せいかく)[personalidade] が 悪(わる)そう」という 印象(いんしょう)[impressão] がすでに 頭(あたま)に 刷(す)り 込(こ)まれてしまう[fica_gravada_na_cabeça] 、そんな イメージ[imagem] です",
+          "portugueseTranslation": "Mesmo que nunca tenha realmente encontrado ninguém daquela classe, a impressão de que 'parece ter personalidade ruim' já fica gravada na cabeça – é essa a imagem"
+        },
+        {
+          "id": "sentence_11",
+          "mixedText": "今(いま)の 中国(ちゅうごく)でも、 日本(にほん)人(じん)と 実(じつ)際(さい)に 会(あ)った 事(こと)がある 中国(ちゅうごく)人(じん)は 多(おお)くありません",
+          "portugueseTranslation": "Na China atual, não há muitos chineses que realmente tenham encontrado japoneses"
+        },
+        {
+          "id": "sentence_12",
+          "mixedText": "（これは 実(じつ)際(さい)、 世界(せかい)中(じゅう)どこの 国(くに)でも、 都市部(としぶ)[área_urbana] 以外(いがい)[fora_de] では 外国人(がいこくじん)[estrangeiro] と 接(せっ)する 機会(きかい)[oportunidade] 自体(じたい)[em_si] が 限(かぎ)られています。）",
+          "portugueseTranslation": "(Isso na verdade, em qualquer país do mundo, fora das áreas urbanas, a própria oportunidade de interagir com estrangeiros é limitada.)"
+        },
+        {
+          "id": "sentence_13",
+          "mixedText": "ですので、 多(おお)くの イメージ[imagem] は「ステレオタイプ（ 固定観念(こていかんねん)[estereótipo] ）」によるものだと言えるでしょう",
+          "portugueseTranslation": "Portanto, pode-se dizer que grande parte da imagem vem de estereótipos"
+        },
+        {
+          "id": "sentence_14",
+          "mixedText": "もし 本当(ほんとう)に 中国(ちゅうごく)人(じん)の 意見(いけん)[opinião] を 一人(ひとり)ずつ 確(たし)かめてみたら――",
+          "portugueseTranslation": "Se realmente fossemos verificar a opinião dos chineses um por um –"
+        },
+        {
+          "id": "sentence_15",
+          "mixedText": "50歳(さい) 以上(いじょう)[acima_de] の 一部(いちぶ)[uma_parte] の 世代(せだい)[geração] の 方(かた)には、 実(じつ)際(さい)に「 恨(うら)み[rancor] 」の 感情(かんじょう)[sentimento] を 持(も)っている 人(ひと)もいます",
+          "portugueseTranslation": "Entre as pessoas de uma parte da geração acima de 50 anos, há aquelas que realmente têm sentimento de rancor"
+        },
+        {
+          "id": "sentence_16",
+          "mixedText": "それは、 第二次世界大戦(だいにじせかいたいせん)[Segunda_Guerra_Mundial] 中(ちゅう)に 家族(かぞく)が 被害(ひがい)[dano] を 受(う)けた[sofreu] など、 現実(げんじつ)[realidade] の 体験(たいけん)[experiência] に 基(もと)づくものです",
+          "portugueseTranslation": "Isso se baseia em experiências reais, como familiares que sofreram danos durante a Segunda Guerra Mundial"
+        },
+        {
+          "id": "sentence_17",
+          "mixedText": "しかし、 はっきり 言(い)うと、 大多(たいた)数(すう)[grande_maioria] の 中国(ちゅうごく)人(じん)は 本物(ほんもの)[de_verdade] の 日本(にほん)人(じん)に 出会(であ)ったとき、 最初(さいしょ)[no_começo] に 感(かん)じる[sentem] のは「 好奇心(こうきしん)[curiosidade] 」であることが 多(おお)いです",
+          "portugueseTranslation": "Porém, falando claramente, quando a grande maioria dos chineses encontra um japonês de verdade, o que sentem no começo é frequentemente 'curiosidade'"
+        },
+        {
+          "id": "sentence_18",
+          "mixedText": "自分(じぶん)が 今(いま)まで 聞(き)いてきたステレオタイプが、 本当(ほんとう)にそうなのか 確(たし)かめてみたい―― そういう 反応(はんのう)[reação] こそが、 むしろ 自然(しぜん)[natural] で 一般的(いっぱんてき)[comum] なものなのです",
+          "portugueseTranslation": "Querer verificar se os estereótipos que ouviu até agora são realmente assim – essa reação é, na verdade, algo natural e comum"
+        }
+      ]
+    }
+  ]
+}
